@@ -1,0 +1,5 @@
+{
+  "name": "BC Point Manager Pro - node, jwt, basurl",
+  "description": "A comprehensive Cash Register and Management Desktop Application for Business Correspondent Points. Features include transaction tracking, commission calculation, customer management, advanced reporting with charts, and a customizable advanced UI.",
+  "requestFramePermissions": []
+}
